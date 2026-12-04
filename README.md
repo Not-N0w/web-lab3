@@ -27,6 +27,8 @@ Java, JSF, PrimeFaces, CDI, JPA, Hibernate, PostgreSQL, WildFly, JavaScript, Web
 
 ![Web Application](img/screenshot.png)
 
+![Web Application clock](img/clock.png)
+
 ### Telegram Bot
 
 ![Telegram Bot](img/telegram.png)
