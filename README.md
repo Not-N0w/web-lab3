@@ -38,7 +38,7 @@ After synchronization, both clients share the same result history.
 Points submitted through Telegram appear in the browser, while browser
 submissions trigger Telegram notifications.
 
-![Telegram Bot](img/telegram.jpg)
+![Telegram Bot](img/telegram.png)
 
 ## Technologies
 
